@@ -82,7 +82,7 @@ void pushFront(List * list, void * data) {
     if (list->head != NULL) {
         nuevo->next = firstList(list);
         list->current->prev = nuevo;
-    } else list->tail = nuevo;
+    } else if (list->head == NULL) list->tail = nuevo;
     list->head = nuevo;
 }
 
