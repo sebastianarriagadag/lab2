@@ -20,3 +20,14 @@ list.c:41:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 b328e0b
+Fri Mar 27 05:47:57 PM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:81:11: error: unused variable ‘nuevo’ [-Werror=unused-variable]
+   81 |     Node* nuevo = createNode(data);
+      |           ^~~~~
+cc1: all warnings being treated as errors
+33301d7
