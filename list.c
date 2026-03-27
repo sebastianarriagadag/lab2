@@ -83,12 +83,12 @@ void pushCurrent(List * list, void * data) {
         list->tail = nuevo;
         list->current->next = nuevo;
         nuevo->prev = list->current;
-    }
+    } else {
     nuevo->next = list->current->next;
     nuevo->next->prev = nuevo;
     list->current->next = nuevo;
     nuevo->prev = list->current;
-    
+    }
     
 }
 
