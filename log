@@ -31,3 +31,8 @@ list.c:81:11: error: unused variable ‘nuevo’ [-Werror=unused-variable]
       |           ^~~~~
 cc1: all warnings being treated as errors
 33301d7
+Fri Mar 27 05:49:51 PM UTC 2026: 
+ list.c | 5 +++++
+ 1 file changed, 5 insertions(+)
+ tests:  0|0
+3e75622
