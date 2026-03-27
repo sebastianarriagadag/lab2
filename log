@@ -72,3 +72,16 @@ Fri Mar 27 06:05:03 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 b87b92e
+Fri Mar 27 06:06:26 PM UTC 2026: 
+ list.c | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:40:10: error: ‘List’ {aka ‘struct List’} has no member named ‘next’
+   40 |     lista->next = NULL;
+      |          ^~
+list.c:41:10: error: ‘List’ {aka ‘struct List’} has no member named ‘prev’
+   41 |     lista->prev = NULL;
+      |          ^~
+21e083d
