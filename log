@@ -228,3 +228,16 @@ Fri Mar 27 11:19:23 PM UTC 2026:
  tests:  10|2
 total_score: 40/60
 7d58f7f
+Fri Mar 27 11:23:01 PM UTC 2026: 
+ list.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushFront’:
+list.c:81:36: error: ‘return’ with a value, in function returning void [-Wreturn-mismatch]
+   81 |     if (list->head == NULL) return NULL;
+      |                                    ^~~~
+list.c:80:6: note: declared here
+   80 | void pushFront(List * list, void * data) {
+      |      ^~~~~~~~~
+8f24427
