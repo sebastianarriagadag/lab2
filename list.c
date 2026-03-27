@@ -80,9 +80,9 @@ void * prevList(List * list) {
 void pushFront(List * list, void * data) {
     Node* nuevo = createNode(data);
     if (list->head != NULL) {
-        nuevo->next = firstList(list);
-        list->current->prev = nuevo;
-    } else if (list->head == NULL) list->tail = nuevo;
+        nuevo->next = list->head;
+        list->head->prev = nuevo;
+    } else list->tail = nuevo;
     list->head = nuevo;
 }
 
