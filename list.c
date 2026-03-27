@@ -79,6 +79,10 @@ void pushBack(List * list, void * data) {
 
 void pushCurrent(List * list, void * data) {
     Node* nuevo = createNode(data);
+    if (list->current->next == NULL) {
+        list->current->next = nuevo;
+        nuevo->prev = list->current;
+    }
     nuevo->next = list->current->next;
     nuevo->next->prev = nuevo;
     list->current->next = nuevo;
