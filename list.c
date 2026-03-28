@@ -123,8 +123,8 @@ void * popCurrent(List * list) {
     if (list->head == NULL) return NULL;
     if (list->current == list->tail) {
         list->tail = list->tail->prev;
-        list->tail->next = NULL;
         free(list->current);
+        list->tail->next = NULL;
         return NULL;
     } 
     Node* der = list->current->next;
