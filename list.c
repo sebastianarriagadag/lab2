@@ -123,6 +123,7 @@ void * popCurrent(List * list) {
     if (list->head == NULL) return NULL;
     if (list->current == list->tail) {
         list->tail = list->tail->prev;
+        list->tail->next = NULL;
         free(list->current);
         return NULL;
     } 
