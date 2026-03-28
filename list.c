@@ -36,6 +36,7 @@ Node * createNode(void * data) {
 
 List * createList() {
     List* lista = (List*) malloc(sizeof(List));
+    assert(lista != NULL);
     lista->head = NULL;
     lista->tail = NULL;
     lista->current = NULL;
@@ -94,7 +95,7 @@ void pushBack(List * list, void * data) {
 // 5. Programe la función void pushCurrent(List * list, void* data), la cual agrega un dato a continuación del nodo apuntado por list->current.
 
 void pushCurrent(List * list, void * data) {
-    if (list->head == NULL) return;
+    if (list->head == NULL || list->current == NULL) return;
     Node* nuevo = createNode(data);
     if (list->current->next == NULL) {
         list->tail = nuevo;
