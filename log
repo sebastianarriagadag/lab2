@@ -275,3 +275,14 @@ Fri Mar 27 11:31:17 PM UTC 2026:
  tests:  11|1
 total_score: 50/60
 5440d53
+Sat Mar 28 12:05:53 AM UTC 2026: 
+ list.c | 16 ++++++++++++++++
+ 1 file changed, 16 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:131:20: error: statement with no effect [-Werror=unused-value]
+  131 |         list->head == list->current->next;
+      |         ~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+cc1: all warnings being treated as errors
+718a691
