@@ -121,14 +121,14 @@ void * popBack(List * list) {
 
 void * popCurrent(List * list) {
     if (list->head == NULL) return NULL;
+    void* dato = list->current->data;
     if (list->current == list->tail) {
         list->tail = list->tail->prev;
         free(list->current);
         list->tail->next = NULL;
-        return NULL;
+        return dato;
     } 
     Node* der = list->current->next;
-    void* dato = list->current->data;
     if (list->current == list->head) {
         list->head = list->current->next;
         list->head->prev = NULL;
